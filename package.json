@@ -1,0 +1,15 @@
+{
+  "name": "climate_disease_stock_project",
+  "version": "1.0.0",
+  "description": "End-to-end local project for forecasting climate-driven dengue outbreak risk and generating pharmaceutical stock signals.",
+  "main": "pitch_deck/generate_pitch_deck.js",
+  "scripts": {
+    "build:deck": "tools\\node\\node.exe -e \"require('./pitch_deck/generate_pitch_deck.js')\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}
